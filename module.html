@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module</title>
+</head>
+<body>
+    <script type="module">
+        // ဒီကုဒ်ကို လက်တွေ ့ စမ်းသပ်ဖို့တေ ာ့ နည်းနည်း ခက်ပါတယ်။ Browser တွေ က Support လုပ်ပေမယ့်
+        // တစ်ခြ ားကုဒ်တွေ ကို Browser Console ထဲမှာ ကေ ာက်ရေ းကြည့်လိုက်လို့ မရပါဘူး။ အနည်းဆုံး
+        // <script type="module"> Element ကို အသုံးပြ ုဖို့ လိုပါတယ်။ ပြ ီးတေ ာ့ ဖိုင်ကနေ တိုက်ရိုက်စမ်း
+        // လို့ မရပါဘူး၊ Web server လေ းတစ်ခုလေ ာက် ရှိမှ စမ်းလို့ရမှာပါ။
+        
+        // math.js
+        export const PI = 3.1416;
+        export function area(r) {
+            return PI * r * r;
+        }
+        // app.js
+        import { PI, area } from './math.js'
+        area(8)
+
+        // default export ရေးထုံးမူကွဲ
+        // math.js
+        function add(a, b) {
+            return a + b;
+        }
+        export default add;
+        // app.js
+        import add from './math' 
+            // or
+        import sum from './math' // add နဲ့ sum နေရာမှာ အဆင်ပြေတာရေးလို့ရတယ် 
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6</title>
+</head>
+<body>
+    <script>
+        // block scope variable
+        // function app() {
+        //     if(true) {
+        //         let i = 10; 
+        //     }
+        //     return i;
+        // }
+        // console.log(app());
+        
+        // const -> object => access to change
+        // const user = { name: 'Bob'}
+        // user.name = 'Tom';
+        // console.log(user.name);
+        
+        // array function => map(), filter(), reduce(), and arrow function
+        // let users = [
+        //     { name: 'Liam', gender: 'Male', age: '20' },
+        //     { name: 'Sue', gender: 'Female', age: '19' },
+        //     { name: 'May', gender: 'Female', age: '18' },
+        // ];
+        // let result = users.filter(user => user.gender === 'Male');
+        // console.table(result);
+        
+        // default parameter value and rest parameter
+        // let add = function(a, b, ...c) {
+        //     return c;
+        // }
+        // console.table(add(1,2,3,4,5));
+        
+        // spread operator
+        // let alphas = ['a', 'b', 'c'];
+        // let nums = [1, 2, 3];
+        // let result = [...alphas, ...nums];
+        // console.log(result);
+
+        // destructuring
+        // let fruits = ['apple', 'orange', 'banana'];
+        // // let a = fruits[0];
+        // let [ a, b, c] = fruits;
+        // console.log(c);
+
+        let user = { name: 'Smith', age: '20'}; // json format
+        let { name, age } = user;
+        console.log(name);
+
+        //string interpolation
+        function show({name, age}) {
+            return `${name} is ${age} years old.`;
+        }
+        console.log(show(user));
+
+        // property shorthand & trailing comma
+        // let name = "Bo Bo";
+        // let age = 21;
+        // let user = {
+        //     name,
+        //     age,
+        //     say() {
+        //         return 'Hello'
+        //     }
+        // }
+        // console.log(user.name);
+        // let info = [
+        //     {name: 'Ko Ko', age: 21},
+        //     {name: 'Mo Mo', age: 19},
+        //     {name: 'Po Po', age: 18}, // -> the last comma is known as trailing comma
+        // ]
+
+    </script>
+</body>
+</html>

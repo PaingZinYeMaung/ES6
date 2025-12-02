@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class</title>
+</head>
+<body>
+    <script>
+        // JavaScript is not Classical OOP. It's Prototype OOP.
+        class Dog {
+            name = 'Liam Pai'; // class field
+
+            walk() {
+                return `${this.name} is walking`;
+            }
+
+            run = () => {
+                return `${this.name} is running`;
+            }
+        }
+        let pai = new Dog();
+        console.log(pai.name);
+        console.log(pai.run());
+    </script>
+</body>
+</html>
